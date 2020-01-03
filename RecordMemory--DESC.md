@@ -5,4 +5,4 @@
 适用于采访、讲座、音乐会议、简报等场合
 简便易操作，强大更可靠
 
-联系：trybst.tb@gmail.com
+联系：trybst@gmail.com
