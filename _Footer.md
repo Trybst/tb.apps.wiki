@@ -3,7 +3,7 @@ Whatever u do, try your best.
 
 Contacts,
 
-* e-Mail ：
+* E-Mail ：
   trybst@trybst.com
 
 * Page :
