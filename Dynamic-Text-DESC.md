@@ -8,7 +8,7 @@ Dynamic Text is a simple app for screen barrage.
 * Change the text font & text size & background color;
 
 Contact:
-trybst@yeah.net
+trybst@trybst.com
 
 -------------
 
@@ -22,4 +22,5 @@ trybst@yeah.net
 * 更改文本字体、文本大小和背景颜色;
 
 联系人:
-trybst@yeah.net
+trybst@trybst.com
+
